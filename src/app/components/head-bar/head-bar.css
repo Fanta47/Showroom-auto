@@ -1,0 +1,118 @@
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.topbar__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+/* Brand */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  user-select: none;
+}
+
+.brand__logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  color: white;
+  background: linear-gradient(135deg, #111 0%, #2b2b2b 60%, #000 100%);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+.brand__title {
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.brand__subtitle {
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.55);
+  margin-top: 2px;
+}
+
+/* Nav */
+.nav {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.nav__link {
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.72);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav__link:hover {
+  background: rgba(0, 0, 0, 0.04);
+  color: rgba(0, 0, 0, 0.9);
+}
+
+.nav__link.active {
+  background: rgba(31, 111, 255, 0.1);
+  color: #1f6fff;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.btn {
+  border: none;
+  border-radius: 14px;
+  padding: 10px 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.btn--ghost {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.btn--ghost:hover {
+  background: rgba(0, 0, 0, 0.07);
+}
+
+.btn--primary {
+  background: #111;
+  color: #fff;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+.btn--primary:hover {
+  filter: brightness(1.05);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .nav {
+    display: none;
+  } /* menu hidden mobile, simple */
+}
